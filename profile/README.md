@@ -29,7 +29,7 @@
 
 </div>
 
-**LibreCorsa** is a racing simulator you open like any other website. Go to [librecorsa.org](https://librecorsa.org/), pick a car and drive: nothing to install, no account, no ads. It plays with a keyboard, a gamepad, a touch screen or a force feedback wheel. I build it on my own and in the open.
+**LibreCorsa** is a racing simulator you open like any other website. Go to [librecorsa.org](https://librecorsa.org/), pick a car and drive: nothing to install, no account, no ads. It plays with a keyboard, a gamepad, a touch screen or a force feedback wheel. I build it in the open at [Velosoft Studios](https://velosoft.dev).
 
 <table>
   <tr>
@@ -161,7 +161,7 @@ The code is under the [GNU AGPL 3.0](https://github.com/librecorsa/librecorsa/bl
 
 <div align="center">
 <sub>
-Made by Alp Yalay · <a href="https://www.youtube.com/@KhazAlp">YouTube</a> · <a href="https://x.com/librecorsa">X</a>
+Created by <a href="https://velosoft.dev">Velosoft Studios</a>, developed by Alp Yalay · <a href="https://www.youtube.com/@KhazAlp">YouTube</a> · <a href="https://x.com/librecorsa">X</a>
 <br>
 LibreCorsa is an independent fan project. It isn't affiliated with Formula 1, the FIA, any team or any circuit.
 </sub>
